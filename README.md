@@ -4,7 +4,7 @@
 * **Name:** Ahmed Almaghrabi
 * **Age:** 20 Years Old
 * **Gender:** Male
-* Nationality:** Saudi Arabia
+* **Nationality:** Saudi Arabia
 * **Role:** Front-end Developer
 > I enjoy turning rough ideas into clean, responsive, and interactive web experiences—building projects that feel tactile, creative, and fun to use.
 
